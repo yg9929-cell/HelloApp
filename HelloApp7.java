@@ -18,4 +18,3 @@ public class HelloApp7 {
 	     System.out.println(greeting);
 	 }
 }
-
